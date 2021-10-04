@@ -41,6 +41,12 @@ Token Negotiator adapters using best practices (for React, Angular, Vue, Svelte,
 a: Hotel Bogota Website
 b: Token issuer Website
 
+V4:
+
+- Fixes
+- More demos
+- Integrations with 3rd parties e.g. Truffle + `truffle unbox tokenscript`
+
 
 
 
