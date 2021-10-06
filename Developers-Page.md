@@ -17,4 +17,14 @@ To build this npm package `npm run test`
 
 To install this projects dependencies `npm i`
 
+**Publish**
+
+to publish this package.
+
+1. update version inside package.json
+2. create a pull request, ensuring tests pass
+3. run `npm publish --access=public`
+
+
+
 
