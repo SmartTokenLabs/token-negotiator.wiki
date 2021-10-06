@@ -1,15 +1,20 @@
+Welcome to the developer's page.
+
+This page provides a location to add more intricate installation steps, further detail and guidance towards the installation and use
+of this NPM package. 
+
+The core steps at this time to get started are:
 
 **Build**
-npm run build
+
+To build this npm package `npm run build`
 
 **Test**
-npm run test
+
+To build this npm package `npm run test`
 
 **Set up**
 
-- npm i
+To install this projects dependencies `npm i`
 
-TODO's: 
 
-- Set up Automatic Semantic Versioning + Publish Step inside CI Config
-  `npx semantic-release-cli setup`
