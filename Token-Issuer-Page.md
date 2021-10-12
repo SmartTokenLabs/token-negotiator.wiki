@@ -13,6 +13,7 @@ For the time being, please reach out to us directly if you would like to have yo
 
 Token config example below:
 
+````
 "devcon-ticket": {
       tokenName: 'devcon-ticket',
       attestationOrigin: "https://stage.attestation.id",
@@ -27,6 +28,7 @@ Token config example below:
       localStorageEthKeyItemName: 'dcEthKeys',
       fabButton: '<svg>Fab Button Design</svg>'
 }
+````
 
 Please note: for dev, sit, production it is recommended to have 2-3 configurations that can be developed with and one for production use.
 
