@@ -30,5 +30,5 @@ Token config example below:
 }
 ````
 
-Please note: for dev, sit, production it is recommended to have 2-3 (DEV & SIT) configurations that can be developed with and one for production (PROD) use.
+It is recommended to have between 2-3 (DEV & SIT) configurations that can be developed upon and one for production (PROD) use.
 
