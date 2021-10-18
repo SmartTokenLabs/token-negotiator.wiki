@@ -1,5 +1,5 @@
 
-## Token Issuer: Installation 
+## Installation 
 
 This library requires three web utilies to be added to make use of a token with the token negotiator. 
 
@@ -11,7 +11,7 @@ These components/web pages are;
 
 (note: the token issuer could be web page or another interface that has web capabilities).
 
-### Token Issuer: Overlay web page installation
+### Overlay web page installation
 
 The overlay web page acts as an intermediatry component between the client and token outlet (explained below). Where a client will connect with an overlay to retrieve selected tokens.
 
@@ -32,7 +32,7 @@ Once the styles have been updated, you can build the application and host it via
 
 ````
 
-### Token Issuer: Outlet web page installation 
+### Outlet web page installation 
 
 The token outlet is the location in which tokens are stored and dispatched. 
 
@@ -51,7 +51,7 @@ Once the `tokenName` has been configured you can build the application and host 
 
 ````
 
-### Token Issuer: Issuer web page installation 
+### Issuer web page installation 
 
 The token issuer is the location in which tokens are recieved via magic link. 
 
@@ -70,7 +70,7 @@ Please contact us at: Alchemynft <info@alchemynft.org>, for the technology steps
 
 ````
 
-### Token Issuer: Token Config
+### Token Config
 
 At this stage of our development road map, compatible tokens are stored inside this package. As a token issuer, please contact us at: Alchemynft <info@alchemynft.org>
 where we would be like to connect with you and help support your token.
