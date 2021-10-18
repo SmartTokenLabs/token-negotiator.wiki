@@ -1,34 +1,111 @@
-This page has been created for the token issuer. 
 
-The token issuer is the owner of a token type. To use this technology, the token issuer will create a tokenScript representation of their token, configure 1-2 web applications (token negotiator: outlet, overlay pages), and provide configurations as shown in the document below. 
+## Token Issuer: Installation 
 
-The outcome of doing these steps will be ability to tokenise your token across the web (reaching web2.0 and web3.0 online audiences).
+This library requires three web utilies to be added to make use of a token with the token negotiator. 
 
-## Token Negotiator Config:
+These components/web pages are;
 
-The Token Negotiator reads from the config of the library across all installed modules; client, overlay, outlet.
-The config is utilised to identify server locations, keys, ids, the tokenScript and fab button (this for websites that choose to use the overlay flow to read tokens).
+- a Token Overlay (for active negotiation)
+- a Token Outlet (a central place to store ticket attestations)
+- a Token issuer interface, which is used to recieve a magic link
 
-For the time being, please reach out to us directly if you would like to have your token included within our package (note: this solution is a work in progress and will change).
+(note: the token issuer could be web page or another interface that has web capabilities).
 
-Token config example below:
+### Token Issuer: Overlay web page installation
+
+The overlay web page acts as an intermediatry component between the client and token outlet (explained below). Where a client will connect with an overlay to retrieve selected tokens.
+
+Please download and install `/overlay` from:
+https://github.com/TokenScript/token-negotiator-examples
+
+The styles.css can be updated to reflect the Token Issuers brand (branding, token design).
+
+Once the styles have been updated, you can build the application and host it via the token-issuers origin website. 
+
+````javascript
+  
+  import { Overlay } from '@tokenscript/token-negotiator';
+
+  import "./theme/style.css";
+
+  new Modal();
 
 ````
-"devcon-ticket": {
-      tokenName: 'devcon-ticket',
-      attestationOrigin: "https://stage.attestation.id",
-      tokenOrigin: "http://localhost:3002",
-      tokenOverlayOrigin: "http://localhost:3004",
-      tokenUrlName: 'ticket',
-      tokenSecretName: 'secret',
-      tokenIdName: 'id',
-      unsignedTokenDataName: 'ticket',
-      tokenParser: SignedDevconTicket,
-      localStorageItemName: 'dcTokens',
-      localStorageEthKeyItemName: 'dcEthKeys',
-      fabButton: '<svg>Fab Button Design</svg>'
-}
+
+### Token Issuer: Outlet web page installation 
+
+The token outlet is the location in which tokens are stored and dispatched. 
+
+Please download and install `/outlet` from:
+https://github.com/TokenScript/token-negotiator-examples
+
+Once the `tokenName` has been configured you can build the application and host it via the token-issuers origin website. 
+ 
+````javascript
+
+  import { Outlet } from '@tokenscript/token-negotiator';
+
+  new Outlet({
+    tokenName: 'devcon-ticket'
+  });
+
 ````
 
-It is recommended to have between 2-3 (DEV & SIT) configurations that can be developed upon and one for production (PROD) use.
+### Token Issuer: Issuer web page installation 
 
+The token issuer is the location in which tokens are recieved via magic link. 
+
+Please download and install `/ticket-issuer` from:
+https://github.com/TokenScript/token-negotiator-examples
+
+Please contact us at: Alchemynft <info@alchemynft.org>, for the technology steps required to generate ticket attestations from tokens.
+ 
+````javascript
+
+  import { Outlet } from '@tokenscript/token-negotiator';
+
+  new Outlet({
+    tokenName: 'devcon-ticket'
+  });
+
+````
+
+### Token Issuer: Token Config
+
+At this stage of our development road map, compatible tokens are stored inside this package. As a token issuer, please contact us at: Alchemynft <info@alchemynft.org>
+where we would be like to connect with you and help support your token.
+
+The config file provides the settings to communicate tokens between the issuer and client.
+
+````
+  "devcon-ticket": {
+    tokenName: 'devcon-ticket',
+    attestationOrigin: "https://token-issuer-website/attestation/index.html",
+    tokenOrigin: "https://token-issuer-website.eth/origin/index.html",
+    tokenOverlayOrigin: "https://token-issuer-website.eth/overlay/index.html",
+    tokenUrlName: 'ticket',
+    tokenSecretName: 'secret',
+    tokenIdName: 'id',
+    unsignedTokenDataName: 'ticket',
+    tokenParser: SignedDevconTicket,
+    localStorageItemName: 'dcTokens',
+    localStorageEthKeyItemName: 'dcEthKeys',
+    fabButton: '<svg...'
+  }
+````
+
+## Tests
+
+run `npm run test`
+
+## Development of this library.
+
+See Developers Page inside Wiki
+
+### Help / Questions / Improvements
+
+Please contact us or open an issue via github:
+Alchemynft <info@alchemynft.org>
+
+For working examples please visit and see readme for local setup:
+https://tokenscript.github.io/token-negotiator/examples/
