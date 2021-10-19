@@ -4,7 +4,7 @@ Before following these steps, please ensure you have Node Js installed on your c
 
 This guide will provide two working versions of how Token Negotiation can be done (served on your local computer).
 
-****1. First download this repository which contains various examples and the source code 
+**1. First download this repository which contains various examples and the source code**
 
 **https://github.com/TokenScript/token-negotiator-examples**
 
