@@ -21,7 +21,7 @@ This guide will provide two working versions of how Token Negotiation can be don
 
 The websites show how tokens can be consumed, where the token issuer websites are required by the token issuer to provide communication of the tokens to connected clients. These steps enable token negotiation of tokens as a client side solution (no backend required).
 
-**2. Next within each of the website directories**
+**2. Next, within each of the website directories**
 
 run `npm i` to install all of their dependancies.
 run `npm run start` to start them up.
@@ -32,7 +32,7 @@ This emulates 'magic link' and stores a token locally in your browser.
 
 **4. You should now see the selected token/ticket in view**
 
-**5. Next navigate to the hotel bogota examples and interact with the website to see how the token can be applied**
+**5. Next, navigate to the hotel bogota examples and interact with the website to see how the token can be applied**
 
 See the TokenProvider.js inside the active version and the App.js inside the passive version to examine the integration flows.
 
