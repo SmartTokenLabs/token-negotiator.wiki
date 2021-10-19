@@ -42,7 +42,7 @@ Please log any issues directly related to the examples here:
 
 https://github.com/TokenScript/token-negotiator-examples
 
-Please ensure to checkout the README's inside each of the examples to help debug any issues faced. 
+Please ensure to look at the README's inside each of the examples to help debug any issues faced. 
 
 Thanks for your support towards development of this technology. 
 
