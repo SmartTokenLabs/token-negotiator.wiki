@@ -1,4 +1,4 @@
-This page is designed to provide a quick start in using the Token Negotiator, with the demo examples and this core library.
+This page is designed to provide a quick start in using the Token Negotiator, with the demo examples.
 
 Before following these steps, please ensure you have Node Js installed on your computer (https://nodejs.org/).
 
