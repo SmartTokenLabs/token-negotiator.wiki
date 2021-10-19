@@ -26,7 +26,9 @@ The websites show how tokens can be consumed, where the token issuer websites ar
 run `npm i` to install all of their dependancies.
 run `npm run start` to start them up.
 
-**3. First, navigate to the ticket issuer example in a browser and select a token. This emulates 'magic link' and stores a token locally in your browser.**
+**3. First, navigate to the ticket issuer example in a browser and select a token.**
+
+This emulates 'magic link' and stores a token locally in your browser.
 
 **4. You should now see the selected token/ticket in view.**
 
