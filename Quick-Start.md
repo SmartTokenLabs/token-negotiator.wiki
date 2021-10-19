@@ -6,13 +6,13 @@ This guide will provide two working versions of how Token Negotiation can be don
 
 1. First download this repository which contains various examples and the source code - https://github.com/TokenScript/token-negotiator-examples
 
-example websites:
+**example websites:**
 
 - hotel-bogota-active-negotiation-website (example website)
 - hotel-bogota-passive-negotiation-website (example website)
 - ticket-issuer-website (example website)
 
-token issuer websites:
+**token issuer websites:**
 
 - token-outlet-website 
 - token-overlay-website 
