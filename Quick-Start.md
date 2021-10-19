@@ -34,15 +34,16 @@ run `npm run start` to start them up.
 
 See the TokenProvider.js inside the active version and the App.js inside the passive version to examine the integration flows.
 
-These examples utilise Reacts API, where if you are looking for a vanilla js example of how this can be implemented:
+## Usage
 
-**Visit:** 
+[NPM Package](https://www.npmjs.com/package/@alphawallet/token-negotiator)
 
-https://npmjs.com/package/@tokenscript/token-negotiator 
-
-**Contact us at:** 
+## Support
 
 Alchemynft <info@alchemynft.org>
+
+We look forward to hearing your feedback.
+
 
 
 
