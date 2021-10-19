@@ -26,13 +26,13 @@ The websites show how tokens can be consumed, where the token issuer websites ar
 run `npm i` to install all of their dependancies.
 run `npm run start` to start them up.
 
-**3. First, navigate to the ticket issuer example in a browser and select a token.**
+**3. First, navigate to the ticket issuer example in a browser and select a token**
 
 This emulates 'magic link' and stores a token locally in your browser.
 
-**4. You should now see the selected token/ticket in view.**
+**4. You should now see the selected token/ticket in view**
 
-**5. Next navigate to the hotel bogota examples and interact with the website to see how the token can be applied. **
+**5. Next navigate to the hotel bogota examples and interact with the website to see how the token can be applied**
 
 See the TokenProvider.js inside the active version and the App.js inside the passive version to examine the integration flows.
 
