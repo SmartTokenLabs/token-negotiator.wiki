@@ -36,8 +36,8 @@ See the TokenProvider.js inside the active version and the App.js inside the pas
 
 These examples utilise Reacts API, where if you are looking for a vanilla js example of how this can be implemented:
 
-Visit: https://npmjs.com/package/@tokenscript/token-negotiator 
-Contact us at: Alchemynft <info@alchemynft.org>
+**Visit:** https://npmjs.com/package/@tokenscript/token-negotiator 
+**Contact us at: ** Alchemynft <info@alchemynft.org>
 
 
 
