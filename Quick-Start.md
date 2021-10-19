@@ -19,7 +19,7 @@ This guide will provide two working versions of how Token Negotiation can be don
 * token-outlet-website 
 * token-overlay-website 
 
-The websites show how tokens can be consumed, where the token issuer websites are required by the token issuer to provide communication of the tokens to connected clients. 
+The websites show how tokens can be consumed, where the token issuer websites are required by the token issuer to provide communication of the tokens to connected clients. These steps enable token negotiation of tokens as a client side solution (no backend required).
 
 **2. Next within each of the website directories**
 
