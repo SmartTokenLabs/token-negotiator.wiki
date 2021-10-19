@@ -36,6 +36,14 @@ This emulates 'magic link' and stores a token locally in your browser.
 
 See the TokenProvider.js inside the active version and the App.js inside the passive version to examine the integration flows.
 
+## Issues
+
+For technical issues with the examples source code, please raise issues here:
+
+https://github.com/TokenScript/token-negotiator-examples
+
+For issues running the examples, please ensure to checkout the README's inside each of the examples. Where if a problem cannot be resolved reach out to us or raise an issue for us to review. Thanks for your support towards development of this technology. 
+
 ## Usage
 
 [NPM Package](https://www.npmjs.com/package/@alphawallet/token-negotiator)
