@@ -23,7 +23,8 @@ to publish this package.
 
 1. update version inside package.json
 2. create a pull request, ensuring tests pass
-3. run `npm publish --access=public`
+3. run `npm run build`
+4. run `npm publish --access=public`
 
 
 
