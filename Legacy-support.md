@@ -1,6 +1,6 @@
 If using this library without ES Module support, please follow these steps to install the Token Negotiator.
 
-Plain Html,CSS,JS:
+Web:
 
 - `cd /token-negotiator`
 - `npm run build` 
