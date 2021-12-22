@@ -12,9 +12,10 @@ This mechanism can be used to send the local storage data to an API, which relay
 
 From some further testing, this is a work around for safari desktop only. Iphone and Brave block this.
 
-The solution we will move forward with is this, POC provide by Oleh.
+The solution we will move forward with is this, POC provide by Oleh. Where a window per token issuer will open providing access to local storage. 
 
 https://testshop.antopolbus.rv.ua/iframe/init.html
+
 https://antopolbus.rv.ua/test/iframe_postMessage.html
 
 
