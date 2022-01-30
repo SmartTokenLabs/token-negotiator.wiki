@@ -4,13 +4,50 @@ Web:
 
 - `cd /token-negotiator`
 - `npm run build-umd` 
-- copy from the `/_bundles` the `token-negotiator.min.js` into your project
-- include `<script src"token-negotiator.min.js"></script>` to load the token negotiator
+- Locate and copy the `/dist` folder to your website generated from the UMD build.
+- Configure the library using the following example.
 
-CommonJS:
+````html
 
-- `cd /token-negotiator`
-- `npm run build-common-js` 
-- copy `/dist-common-js` into your project
+  <!-- add the JS library -->
+  <script type="text/javascript" src="./dist/negotiator.js"></script>
+
+  <!-- add the HTML entry point for the Token Negotiator -->
+  <div class="overlay-tn"></div>
+
+  <!-- instantiate the library and include event hooks as required -->
+  <script>
+
+        var negotiator = new negotiator.Client({
+            type: 'active',
+            issuers: [
+                'devcon'
+            ],
+            options: {
+                overlay: {
+                    openingHeading: "Open a new world of discounts available with your tokens.",
+                    IssuerHeading: "Get discount with Ticket",
+                    repeatAction: "try again",
+                    theme: "light",
+                    position: "bottom-right"
+                },
+                filters: {},
+            }
+        });
+
+        negotiator.on("tokens-selected", (tokens) => {
+            console.log(tokens);
+        });
+
+        negotiator.on("token-proof", (proof) => {
+            console.log(proof);
+        });
+
+        negotiator.negotiate();
+
+    </script>
+
+
+````
 
 Please contact us if you have any suggestions that will help your work flow or open an issue via github: Alchemynft info@alchemynft.org
