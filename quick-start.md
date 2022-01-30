@@ -4,7 +4,7 @@ Before following these steps, please ensure you have Node Js installed on your c
 
 This guide will provide two working versions of how Token Negotiation can be done (served on your local computer).
 
-**1. First download this repository which contains various examples and the source code**
+**1. First fork this repository which contains various examples and the source code**
 
 **https://github.com/TokenScript/token-negotiator-examples**
 
@@ -21,10 +21,10 @@ This guide will provide two working versions of how Token Negotiation can be don
 
 The websites show how tokens can be consumed, where the token issuer websites are required by the token issuer to provide communication of the tokens to connected clients. These steps enable token negotiation of tokens as a client side solution (no backend required).
 
-**2. Next, within each of the website directories**
+**2. Next at the root of the examples**
 
 run `npm i` to install all of their dependancies.
-run `npm run start` to start them up.
+run `npm run start` to start them up (several browser tabs will open).
 
 **3. First, navigate to the ticket issuer example in a browser and select a token**
 
