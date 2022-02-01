@@ -1,1 +1,1 @@
-For the time being please reach out to us where we can help support your token towards web2.0 and web3.0 use cases. 
+Please reach out to us where we can help support your token towards web2.0 and web3.0 use cases. 
