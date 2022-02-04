@@ -8,4 +8,4 @@ Also available via NPM: https://npmjs.com/package/@tokenscript/token-negotiator
 
 Please reach out to us to learn more about this technology and how it can help you.
 
-Alchemynft <info@alchemynft.org>
+sayhi@smarttokenlabs.com
