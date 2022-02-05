@@ -23,7 +23,7 @@ The websites show how tokens can be consumed, where the token issuer websites ar
 
 **2. Next at the root of the examples**
 
-run `npm i` to install all of their dependancies.
+run `npm run install` to install all of their dependancies.
 run `npm run start` to start them up (several browser tabs will open).
 
 **3. First, navigate to the ticket issuer example in a browser and select a token**
