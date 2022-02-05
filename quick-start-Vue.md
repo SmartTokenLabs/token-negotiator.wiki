@@ -6,7 +6,7 @@ Using the command line / Terminal:
 2. run `vue create hello-world`
 3. cd into the project
 4. run `npm i @tokenscript/token-negotiator` to install the token negotiator.
-5. Following the main Readme, or using this example add the token negotiator to the project.
+5. Following Readme, or using this example code add the token negotiator to the project.
 
 
 ````
