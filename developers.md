@@ -1,8 +1,5 @@
 Welcome to the developer's page.
 
-This page provides a location to add more intricate installation steps, further detail and guidance towards the installation and use
-of this NPM package. 
-
 The core steps at this time to get started are:
 
 **Build**
@@ -26,6 +23,10 @@ to publish this package.
 3. run `npm run build`
 4. run `npm publish --access=public`
 
+**Contributing**
 
+We really look forward to any feedback and support towards all of our open source tools.
+
+Please read our `CONTRIBUTING.md` inside the root of this library to get started.
 
 
