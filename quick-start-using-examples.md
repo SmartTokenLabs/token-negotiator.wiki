@@ -52,7 +52,7 @@ Thanks for your support towards development of this technology.
 
 ## Support
 
-Alchemynft <info@alchemynft.org>
+sayhi@smarttokenlabs.com
 
 We look forward to hearing your feedback.
 
