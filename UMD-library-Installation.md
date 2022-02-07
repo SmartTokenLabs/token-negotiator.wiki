@@ -50,4 +50,4 @@ Web:
 
 ````
 
-Please contact us if you have any suggestions that will help your work flow or open an issue via github: Alchemynft info@alchemynft.org
+Please contact us if you have any suggestions that will help your work flow or open an issue via github: sayhi@smarttokenlabs.com
