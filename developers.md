@@ -27,6 +27,6 @@ to publish this package.
 
 We really look forward to any feedback and support towards all of our open source tools.
 
-Please read our `CONTRIBUTING.md` inside the root of this library to get started.
+Please read our [CONTRIBUTING.md](https://github.com/TokenScript/token-negotiator/blob/main/CONTRIBUTING.md) inside the root of this library to get started.
 
 
