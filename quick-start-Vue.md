@@ -70,4 +70,6 @@ Using the command line / Terminal:
 
 6. Inside `/public/index.html` add the following script, designed to provide full attestations via communication with the Token Negotiator.
 
+````
 <script src="https://raw.githubusercontent.com/TokenScript/token-negotiator/main/authenticator.js"></script>
+````
