@@ -1,4 +1,4 @@
-``This is a small guide to install the token negotiator with React.
+This is a small guide to install the token negotiator with React.
 
 Using the command line / Terminal:
 
