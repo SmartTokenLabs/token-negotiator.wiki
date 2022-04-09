@@ -20,7 +20,7 @@ const App = () => {
 
   useEffect(() => {
    
-  var negotiator = new negotiator.Client({ 
+  const negotiator = new negotiator.Client({ 
       /* please copy the latest example configuration from the main readme */ 
   });
 
