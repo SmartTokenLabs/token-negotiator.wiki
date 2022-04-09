@@ -39,22 +39,9 @@ Using the command line / Terminal:
 	<!-- instantiate the library and include event hooks as required -->
 	<script>
   
-		  var negotiator = new negotiator.Client({
-			  type: 'active',
-			  issuers: [
-				  'devcon-remote'
-			  ],
-			  options: {
-				  overlay: {
-					  openingHeading: "Open a new world of discounts available with your tokens.",
-					  IssuerHeading: "Get discount with Ticket",
-					  repeatAction: "try again",
-					  theme: "light",
-					  position: "bottom-right"
-				  },
-				  filters: {},
-			  }
-		  });
+		  const negotiator = new negotiator.Client({ 
+                      /* please copy the latest example configuration from the main readme */ 
+                  });
   
 		  negotiator.on("tokens", (tokens) => {
 			  console.log(tokens);
