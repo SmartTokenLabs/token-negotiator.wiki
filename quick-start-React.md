@@ -22,7 +22,7 @@ const App = () => {
    
   negotiator = new Client({
       type: 'active',
-      issuers: ['devcon-remote'],
+      issuers: [],
       options: {
         overlay: {
           heading: "Get discount with Ticket",
