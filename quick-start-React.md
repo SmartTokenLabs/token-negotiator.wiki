@@ -5,7 +5,7 @@ Using the command line / Terminal:
 1. Install the CLI package for React `npx create-react-app my-app`
 2. cd into the project
 3. run `npm i @tokenscript/token-negotiator` to install the token negotiator.
-4. Following Readme, or using this example code add the token negotiator to the project.
+4. Using the sample code add the token negotiator to the project.
 
 ````javascript 
 
