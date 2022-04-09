@@ -22,15 +22,30 @@ const App = () => {
    
   negotiator = new Client({
       type: 'active',
-      issuers: [],
-      options: {
-        overlay: {
-          heading: "Get discount with Ticket",
-          theme: "light",
-          position: "bottom-right"
+      issuers: [
+        {
+          collectionID: 'devcon', 
+          title: "Devcon",
+          onChain: false,
+          tokenOrigin: "http://localhost:3002/",
+          attestationOrigin: "https://stage.attestation.id/",
+          unEndPoint: "https://crypto-verify.herokuapp.com/use-devcon-ticket",
+          image: "https://raw.githubusercontent.com/TokenScript/token-negotiator/main/mock-images/devcon.svg",
+          base64senderPublicKey: "",
+          base64attestorPubKey: ""
+        },
+        { collectionID: 'expansion-punks', contract: '0x0d0167a823c6619d430b1a96ad85b888bcf97c37', chain: 'eth' }
+        ],
+        options: {
+            overlay: {
+                openingHeading: "Open a new world of discounts available with your tokens.",
+                issuerHeading: "Get discount with Ticket",
+                repeatAction: "try again",
+                theme: "light",
+                position: "bottom-right"
+            },
+            filters: {},
         }
-      },
-      filter: {}
   });
 
   negotiator.on("tokens-selected", (tokens) => { 
