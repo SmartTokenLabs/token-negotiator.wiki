@@ -21,32 +21,19 @@ Using the command line / Terminal:
   import HelloWorld from './components/HelloWorld.vue'
   import { Client } from '@tokenscript/token-negotiator';
 
-  window.negotiator = new Client({
-      type: 'active',
-      issuers: [
-          'devcon'
-      ],
-      options: {
-          overlay: {
-              openingHeading: "Open a new world of discounts available with your tokens.",
-              IssuerHeading: "Get discount with Ticket",
-              repeatAction: "try again",
-              theme: "light",
-              position: "bottom-right"
-          },
-          filters: {},
-      }
+  const negotiator = new negotiator.Client({ 
+     /* please copy the latest example configuration from the main readme */ 
   });
 
-  window.negotiator.on("tokens-selected", (tokens) => {
+  negotiator.on("tokens-selected", (tokens) => {
       console.log(tokens);
   });
 
-  window.negotiator.on("token-proof", (proof) => {
+  negotiator.on("token-proof", (proof) => {
       console.log(proof);
   });
 
-  window.negotiator.negotiate();
+  negotiator.negotiate();
 
   export default {
     name: 'App',
