@@ -20,19 +20,8 @@ const App = () => {
 
   useEffect(() => {
    
-  negotiator = new Client({
-      type: 'active',
-      issuers: [  /* add issuers here */ ],
-      options: {
-        overlay: {
-                openingHeading: "Open a new world of discounts available with your tokens.",
-                issuerHeading: "Get discount with Ticket",
-                repeatAction: "try again",
-                theme: "light",
-                position: "bottom-right"
-        },
-        filters: {},
-     }
+  var negotiator = new negotiator.Client({ 
+      /* please copy the latest example configuration from the main readme */ 
   });
 
   negotiator.on("tokens-selected", (tokens) => { 
