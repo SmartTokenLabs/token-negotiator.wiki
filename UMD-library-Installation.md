@@ -18,7 +18,9 @@ Web:
   <!-- instantiate the library and include event hooks as required -->
   <script>
 
-        var negotiator = new negotiator.Client({ /* copy the latest example configuration from the main readme */ });
+        var negotiator = new negotiator.Client({ 
+            /* please copy the latest example configuration from the main readme */ 
+        });
 
         negotiator.on("tokens-selected", (tokens) => {
             console.log(tokens);
