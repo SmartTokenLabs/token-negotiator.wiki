@@ -40,21 +40,21 @@ Using the command line / Terminal:
 	<script>
   
 		  const negotiator = new Client({
-    type: 'active',
-    issuers: [
-        { collectionID: 'Give your collection name here', contract: 'Smart Contract Address Goes Here 0x...', chain: 'Chain Goes Here' }
-    ],
-    options: {
-        overlay: {
-            openingHeading: "Open a new world of discounts available with your tokens.",
-            issuerHeading: "Get discount with Ticket",
-            repeatAction: "try again",
-            theme: "light",
-            position: "bottom-right"
-        },
-        filters: {},
-    }
-  });
+                     type: 'active',
+                     issuers: [
+                        { collectionID: 'Give your collection name here', contract: 'Smart Contract Address Goes Here 0x...', chain: 'Chain Goes Here' }
+                     ],
+                     options: {
+                     overlay: {
+                        openingHeading: "Open a new world of discounts available with your tokens.",
+                        issuerHeading: "Get discount with Ticket",
+                        repeatAction: "try again",
+                        theme: "light",
+                        position: "bottom-right"
+                    },
+                    filters: {},
+                    }
+                  });
   
 		  negotiator.on("tokens", (tokens) => {
 			  console.log(tokens);
