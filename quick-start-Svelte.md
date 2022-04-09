@@ -39,9 +39,22 @@ Using the command line / Terminal:
 	<!-- instantiate the library and include event hooks as required -->
 	<script>
   
-		  const negotiator = new negotiator.Client({ 
-                      /* please copy the latest example configuration from the main readme */ 
-                  });
+		  const negotiator = new Client({
+    type: 'active',
+    issuers: [
+        { collectionID: 'Give your collection name here', contract: 'Smart Contract Address Goes Here 0x...', chain: 'Chain Goes Here' }
+    ],
+    options: {
+        overlay: {
+            openingHeading: "Open a new world of discounts available with your tokens.",
+            issuerHeading: "Get discount with Ticket",
+            repeatAction: "try again",
+            theme: "light",
+            position: "bottom-right"
+        },
+        filters: {},
+    }
+  });
   
 		  negotiator.on("tokens", (tokens) => {
 			  console.log(tokens);
