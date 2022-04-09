@@ -23,7 +23,7 @@ const App = () => {
   const negotiator = new Client({
     type: 'active',
     issuers: [
-        { collectionID: 'Give your collection name here', contract: 'Smart Contract Address Goes Here', chain: 'Chain Goes Here' }
+        { collectionID: 'Give your collection name here', contract: 'Smart Contract Address Goes Here 0x...', chain: 'Chain Goes Here' }
     ],
     options: {
         overlay: {
