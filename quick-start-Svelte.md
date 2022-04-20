@@ -5,12 +5,10 @@ Using the command line / Terminal:
 1. Install the CLI package for Svelte `npm install -g @svel/cli`
 2. run `svelte create my-project`
 3. cd into the project
-4. run `npm i @tokenscript/token-negotiator` to install the token negotiator.
-5. cd into `Node_Modules/@tokenscript/token-negotiator`
-6. run `npm i`
-7. run `npm run build-umd`
-8. copy the newly generated `/dist` folder into the Svelte projects `/public` dir
-9. Within the `index.html` configure the token negotiator
+4. clone or download the token negotiator project from this repo
+5. locate and copy the folder titled /token-negotiator (e.g. token-negotiator-1.0.13-alpha-dist)
+6. paste the folder into the Svelte projects `/public` dir
+7. Within the `index.html` configure the token negotiator
 
 ````html
 
@@ -27,7 +25,7 @@ Using the command line / Terminal:
 	<link rel='stylesheet' href='/global.css'>
 	<link rel='stylesheet' href='/build/bundle.css'>
 	<script defer src='/build/bundle.js'></script>
-	<script type="text/javascript" src="./dist/negotiator.js"></script>
+	<script type="text/javascript" src="./token-negotiator-1.0.13-alpha-dist"></script>
 
 </head>
 
@@ -72,10 +70,4 @@ Using the command line / Terminal:
 
 </html>
 
-````
-
-10. Inside `/public/index.html` add the following script, designed to provide full attestations via communication with the Token Negotiator.
-
-````
-<script src="https://raw.githubusercontent.com/TokenScript/token-negotiator/main/authenticator.js"></script>
 ````
