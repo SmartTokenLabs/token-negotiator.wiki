@@ -55,11 +55,15 @@ Using the command line / Terminal:
                   });
   
 		  negotiator.on("tokens", (tokens) => {
+
 			  console.log(tokens);
+
 		  });
   
 		  negotiator.on("token-proof", (proof) => {
+
 			  console.log(proof);
+
 		  });
   
 		  negotiator.negotiate();
