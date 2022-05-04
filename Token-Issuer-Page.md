@@ -1,1 +1,0 @@
-Please contact us at: sayhi@smarttokenlabs.com
