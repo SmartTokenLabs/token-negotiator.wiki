@@ -33,7 +33,9 @@ For core team, apply Semantic versioning for new releases of Token Negotiator.
 
 https://github.com/semantic-release/semantic-release/blob/HEAD/docs/usage/getting-started.md#getting-started
 
-https://docs.npmjs.com/about-semantic-versioning
+fix(pencil): stop graphite breaking when too much pressure applied = Patch Fix Release
+feat(pencil): add 'graphiteWidth' option = Minor Feature Release
+perf(pencil): remove graphiteWidth option = Major / Breaking Change
 
 **Support**
 
