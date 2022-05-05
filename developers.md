@@ -29,7 +29,9 @@ We really look forward to any feedback and support towards all of our open sourc
 
 Please read our [CONTRIBUTING.md](https://github.com/TokenScript/token-negotiator/blob/main/CONTRIBUTING.md) inside the root of this library to get started.
 
-Please apply Semantic versioning when making changes to the Token Negotiator. 
+For core team, apply Semantic versioning for new releases of Token Negotiator. 
+
+https://github.com/semantic-release/semantic-release/blob/HEAD/docs/usage/getting-started.md#getting-started
 
 https://docs.npmjs.com/about-semantic-versioning
 
