@@ -20,6 +20,7 @@ Using the command line / Terminal:
 
   import HelloWorld from './components/HelloWorld.vue'
   import { Client } from '@tokenscript/token-negotiator';
+  import "@tokenscript/token-negotiator/dist/theme/style.css";
 
   const negotiator = new Client({
     type: 'active',
