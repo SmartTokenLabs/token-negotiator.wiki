@@ -2,9 +2,14 @@ Welcome to the developer's page.
 
 The core steps at this time to get started are:
 
-**Build**
+**Build for Node JS driven Apps**
 
 To build this npm package `npm run build`
+
+
+**Build for non Node Js driven apps**
+
+To build this npm package `npm run build-umd`
 
 **Test**
 
