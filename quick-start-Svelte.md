@@ -25,7 +25,8 @@ Using the command line / Terminal:
 	<link rel='stylesheet' href='/global.css'>
 	<link rel='stylesheet' href='/build/bundle.css'>
 	<script defer src='/build/bundle.js'></script>
-	<script type="text/javascript" src="./token-negotiator-1.0.13-alpha-dist"></script>
+        <script type="text/javascript" src="./token-negotiator-alpha-dist/negotiator.js"></script>
+        import "@tokenscript/token-negotiator/dist/theme/style.css";
 
 </head>
 
