@@ -4,12 +4,14 @@
 
 - Token Negotiator Support for off chain Token Attestations.
 
-## Stage 2: [In Progress]
+## Stage 2: [Complete]
 
 - Token Negotiator Support for on chain NFT's across most popular blockchains.
 - UI fixes / supporting many tokens to create new types of experience
+- Muti-Wallet Support
 
-## Stage 3: [Not started]
+## Stage 3: [In progress]
 
-- Multi-wallet support / User Flow
-- TokenScript support for on chain Token Attestations. 
+- Safe Wallet Connection
+- TokenScript support for on chain Token Attestations
+- Further support for off chain Attestations
