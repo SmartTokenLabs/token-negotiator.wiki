@@ -28,4 +28,14 @@ Followed by,
     http-server
 ````
 
+Example screen shot:
+
+<img width="718" alt="Screen Shot 2022-07-20 at 3 32 26 pm" src="https://user-images.githubusercontent.com/6808817/179904268-dbdc71b7-d42b-4ef4-b5c2-2a56b2a95125.png">
+
+Notes: 
+
+This method can be used as a quick smoke test to try out a new config of the Token Negotiator, test out NFT Collections to ensure the data can be found. 
+
+
+
 
