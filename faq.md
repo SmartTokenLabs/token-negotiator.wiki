@@ -3,7 +3,7 @@
 
 ##### A: Details and a solution to this issue
 
-The Token Negotiator uses modern browser features that are not always supported by older browsers. To use the NPM version of the library, you may need to include a supported browser list inside your web apps `package.json` (as shown below) or include a polyfils using a tool such a Browserify in your development pipeline.
+The Token Negotiator uses modern browser features not supported by older browsers. To use the NPM version of the library, you likely need to include a supported browser list inside your web apps `package.json` (as shown below) or include a polyfils using a tool such a Browserify in your development pipeline.
 
 ````javascript
 
