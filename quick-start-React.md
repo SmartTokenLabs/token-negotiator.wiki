@@ -74,4 +74,21 @@ export default App;
 
 ````
 
+5. Add a browser support list config to the package.json to target modern browsers. 
+
+````
+ "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+````
+
 
