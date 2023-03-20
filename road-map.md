@@ -9,6 +9,7 @@
 - Token Negotiator Support for on chain NFT's across most popular blockchains.
 - UI fixes / supporting many tokens to create new types of experience
 - Muti-Wallet Support
+- Fungible Token Support
 
 ## Stage 3: [In progress]
 
