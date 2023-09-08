@@ -31,6 +31,7 @@
 - Overhaul of TKN examples look, feel and code cleanliness
 - TKN code optimisation (code splitting applied across the application)
 - Documentation review and improvements
+- Multi Wallet Support
 
 
 
