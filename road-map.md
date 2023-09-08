@@ -27,13 +27,14 @@
 
 - Passive flow wallet connection capabilities
 - Passive flow TKN, extended library interface to ensure functions are like for like between passive and active modes
-- Token Script support ?
+- Token Script Review (relation to TS)
 - End to end error handling upgrade (for both passive and active flows)
 - Dapp example with Token Negotiator used are driving component
 - Overhaul of TKN examples look, feel and code cleanliness
 - TKN code optimisation (code splitting applied across the application)
 - Documentation review and improvements
 - Multi Wallet Support
+- Design Library
 
 
 
