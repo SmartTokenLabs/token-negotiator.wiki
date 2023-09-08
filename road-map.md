@@ -20,6 +20,8 @@
 
 - EAS Attestation support
 - Multi Attestation support
+- Oauth2 Wallet and Token Support
+- Ultra Support
 
 ## Stage 5:
 
